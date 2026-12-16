@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO e Partilha (Open Graph) -->
+  <title>Brasa Burger — Hambúrgueres artesanais em Lisboa</title>
+  <meta
+    name="description"
+    content="Carne 100% fresca, pão artesanal e molhos da casa. Pede já o teu hambúrguer artesanal na brasa em Lisboa pelo WhatsApp."
+  />
+  <meta property="og:title" content="Brasa Burger — Hambúrgueres artesanais em Lisboa" />
+  <meta
+    property="og:description"
+    content="O hambúrguer que vais lembrar. Feito na hora na brasa, entregue quentinho."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/hero-burger.jpg" />
+
+  <!-- Fontes do Google: Bebas Neue e Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Folha de estilos principal -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       BARRA PROMOCIONAL NO TOPO (PODE SER FECHADA PELO CLIENTE)
+       ====================================================================== -->
+  <div id="promo-bar" class="promo-bar" role="region" aria-label="Promoção do dia">
+    <span id="promo-bar-text">🔥 Combo Clássico com 10% de desconto hoje</span>
+    <button
+      id="promo-bar-close"
+      class="promo-bar-close"
+      type="button"
+      aria-label="Fechar barra promocional"
+    >
+      &times;
+    </button>
+  </div>
+
+  <!-- ======================================================================
+       4.1 HEADER STICKY
+       ====================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <!-- Logo à esquerda -->
+      <a href="#inicio" class="brand-logo" aria-label="Brasa Burger - Início">
+        <span class="brand-icon" aria-hidden="true">
+          <!-- Ícone simples de hambúrguer (estilo Lucide) -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 11h16a1 1 0 0 1 1 1v.5c0 1.5-1 2.5-2.5 2.5h-13C4 15 3 14 3 12.5V12a1 1 0 0 1 1-1Z"/>
+            <path d="M5 11C5 7.5 8 5 12 5s7 2.5 7 6"/>
+            <path d="M5 15v1.5A2.5 2.5 0 0 0 7.5 19h9a2.5 2.5 0 0 0 2.5-2.5V15"/>
+          </svg>
+        </span>
+        <span id="header-brand-name">BRASA BURGER</span>
+      </a>
+
+      <!-- Links de navegação desktop -->
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#menu">Menu</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!-- Botão direito + Menu hambúrguer mobile -->
+      <div class="header-actions">
+        <a
+          id="header-whatsapp-cta"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm header-cta"
+        >
+          Pedir agora
+        </a>
+        <button
+          id="mobile-menu-open"
+          class="mobile-menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile em ecrã inteiro -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <button id="mobile-menu-close" class="mobile-menu-close" type="button" aria-label="Fechar menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <nav class="mobile-menu-links" aria-label="Navegação mobile">
+      <a href="#inicio" class="mobile-nav-link">Início</a>
+      <a href="#menu" class="mobile-nav-link">Menu</a>
+      <a href="#destaques" class="mobile-nav-link">Destaques</a>
+      <a href="#sobre" class="mobile-nav-link">Sobre</a>
+      <a href="#avaliacoes" class="mobile-nav-link">Avaliações</a>
+      <a href="#contacto" class="mobile-nav-link">Contacto</a>
+    </nav>
+    <a
+      id="mobile-whatsapp-cta"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-primary"
+    >
+      Pedir agora
+    </a>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         4.2 HERO
+         ==================================================================== -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <h1 class="hero-title">O hambúrguer que vais lembrar.</h1>
+          <p class="hero-subtitle">
+            Carne 100% fresca, pão artesanal e molhos da casa. Feito na hora, entregue quente.
+          </p>
+          <div class="hero-actions">
+            <a
+              id="hero-whatsapp-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Fazer pedido
+            </a>
+            <a href="#menu" class="btn btn-secondary">Ver o menu</a>
+          </div>
+          <p id="hero-trust-row" class="hero-trust">
+            <span class="hero-trust-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+              </svg>
+            </span>
+            <span id="hero-trust-text">+5.000 clientes felizes • Aberto 12h–23h • Entrega em toda a cidade</span>
+          </p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-card">
+            <img
+              src="images/hero-burger.jpg"
+              alt="Hambúrguer artesanal duplo na brasa com queijo cheddar derretido e pão brioche"
+              loading="eager"
+            />
+            <span class="hero-badge hero-badge--top">🔥 Mais vendido</span>
+            <span class="hero-badge hero-badge--bottom-left">⭐ 4.9 avaliação</span>
+            <span class="hero-badge hero-badge--bottom-right">🚴 Entrega rápida</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.3 DESTAQUES ("OS MAIS PEDIDOS")
+         ==================================================================== -->
+    <section id="destaques" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="eyebrow">Favoritos da casa</span>
+            <h2>Os mais pedidos</h2>
+          </div>
+          <a href="#menu" class="text-link">
+            Ver menu completo
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Os 3 cartões são preenchidos automaticamente a partir de js/menu-data.js -->
+        <div id="featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.4 MENU COMPLETO (COM ABAS POR CATEGORIA)
+         ==================================================================== -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Cardápio artesanal</span>
+          <h2>O nosso menu</h2>
+        </div>
+
+        <!-- Abas das categorias (geradas a partir de js/menu-data.js) -->
+        <div id="menu-tabs" class="menu-tabs reveal" role="tablist" aria-label="Categorias do menu"></div>
+
+        <!-- Grelha dos itens da categoria ativa -->
+        <div id="menu-grid" class="menu-grid" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.6 COMO FUNCIONA ("PEDIR É FÁCIL")
+         ==================================================================== -->
+    <section id="como-funciona" class="section">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Simples e rápido</span>
+          <h2>Pedir é fácil</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11h16a1 1 0 0 1 1 1v.5c0 1.5-1 2.5-2.5 2.5h-13C4 15 3 14 3 12.5V12a1 1 0 0 1 1-1Z"/>
+                <path d="M5 11C5 7.5 8 5 12 5s7 2.5 7 6"/>
+                <path d="M5 15v1.5A2.5 2.5 0 0 0 7.5 19h9a2.5 2.5 0 0 0 2.5-2.5V15"/>
+              </svg>
+            </div>
+            <h3 class="step-title">1. Escolhe o teu burger</h3>
+            <p class="step-desc">
+              Explora o nosso menu artesanal e adiciona os teus favoritos ao pedido.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3 class="step-title">2. Envia o pedido no WhatsApp</h3>
+            <p class="step-desc">
+              Confirma os teus itens com um clique e envia diretamente para a nossa cozinha.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18.5" cy="17.5" r="3.5"/>
+                <circle cx="5.5" cy="17.5" r="3.5"/>
+                <circle cx="15" cy="5" r="1"/>
+                <path d="M12 17.5V14l-3-3 4-3 2 3h2"/>
+              </svg>
+            </div>
+            <h3 class="step-title">3. Recebe quentinho em casa</h3>
+            <p class="step-desc">
+              Preparamos na hora na brasa e entregamos rapidamente à tua porta.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.7 SOBRE NÓS
+         ==================================================================== -->
+    <section id="sobre" class="section">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img
+            src="images/about-kitchen.jpg"
+            alt="Cozinha da Brasa Burger com carne fresca a grelhar em brasa viva"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow">A nossa história</span>
+          <h2>Sobre nós</h2>
+          <p id="about-description" class="about-text">
+            Somos a Brasa Burger, uma hamburgaria feita por apaixonados por hambúrguer. Usamos carne fresca, pão artesanal e molhos feitos na casa. Cada burger é preparado na hora, porque a qualidade não tem atalhos.
+          </p>
+          <div id="about-stats" class="stats-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.8 AVALIAÇÕES ("QUEM PROVA, VOLTA")
+         ==================================================================== -->
+    <section id="avaliacoes" class="section">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Opiniões reais</span>
+          <h2>Quem prova, volta</h2>
+        </div>
+
+        <!-- Cartões de avaliações carregados a partir de js/menu-data.js -->
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.9 GALERIA ("DIRETO DA BRASA")
+         ==================================================================== -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span id="gallery-handle" class="eyebrow">@brasaburger</span>
+            <h2>Direto da brasa</h2>
+          </div>
+          <a
+            id="gallery-instagram-btn"
+            href="https://instagram.com/brasaburger"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary btn-sm"
+          >
+            Segue-nos no Instagram @brasaburger
+          </a>
+        </div>
+
+        <!-- Fotos da galeria carregadas a partir de js/menu-data.js -->
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.10 CONTACTO & LOCALIZAÇÃO
+         ==================================================================== -->
+    <section id="contacto" class="section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Visita-nos ou pede já</span>
+          <h2>Contacto &amp; Localização</h2>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-item-title">Morada</div>
+                <div id="contact-address" class="contact-item-value">Rua da Brasa, 124 — Lisboa, Portugal</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-item-title">Horário</div>
+                <div id="contact-hours" class="contact-item-value">Todos os dias: 12h00 – 23h00</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </span>
+              <div>
+                <div class="contact-item-title">Telefone / WhatsApp</div>
+                <div class="contact-item-value">
+                  <a id="contact-phone-link" href="tel:+351912345678">+351 912 345 678</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a
+            id="contact-whatsapp-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            Falar connosco
+          </a>
+
+          <div class="contact-socials">
+            <a id="social-instagram-link" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+            <a id="social-facebook-link" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">Facebook</a>
+            <a id="social-tiktok-link" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">TikTok</a>
+          </div>
+        </div>
+
+        <div class="map-card reveal">
+          <iframe
+            id="google-map-iframe"
+            title="Localização da Brasa Burger no Google Maps"
+            src=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       4.11 FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div id="footer-brand-name" class="footer-brand-name">BRASA BURGER</div>
+        <p id="footer-slogan" class="footer-slogan">Feito na brasa. Feito para ti.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Links rápidos">
+        <a href="#inicio">Início</a>
+        <a href="#menu">Menu</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="footer-right">
+        <div class="footer-social-icons">
+          <a id="footer-ig" href="#" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+            </svg>
+          </a>
+          <a id="footer-fb" href="#" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a id="footer-tt" href="#" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="TikTok">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+            </svg>
+          </a>
+        </div>
+        <p id="footer-copy" class="footer-copy">© 2026 Brasa Burger. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       BOTÕES FLUTUANTES: WHATSAPP (ESQUERDA) + CARRINHO (DIREITA)
+       ====================================================================== -->
+  <a
+    id="fab-whatsapp"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fab-whatsapp"
+    aria-label="Falar pelo WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+  </a>
+
+  <button
+    id="fab-cart"
+    type="button"
+    class="fab-cart"
+    aria-label="Abrir carrinho de pedido"
+    aria-expanded="false"
+    aria-controls="cart-drawer"
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <path d="M16 10a4 4 0 0 1-8 0"/>
+    </svg>
+    <span id="cart-count-badge" class="fab-cart-badge">0</span>
+  </button>
+
+  <!-- ======================================================================
+       4.5 GAVETA LATERAL DO CARRINHO / PEDIDO
+       ====================================================================== -->
+  <div id="cart-backdrop" class="cart-backdrop"></div>
+  <aside
+    id="cart-drawer"
+    class="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="cart-header">
+      <h2 id="cart-drawer-title" class="cart-title">O teu pedido</h2>
+      <button id="cart-close-btn" class="cart-close" type="button" aria-label="Fechar carrinho">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="cart-items-container" class="cart-body"></div>
+
+    <div class="cart-footer">
+      <div class="cart-form">
+        <label class="sr-only" for="customer-name">O teu nome</label>
+        <input
+          id="customer-name"
+          class="cart-input"
+          type="text"
+          placeholder="O teu nome *"
+          autocomplete="name"
+        />
+
+        <label class="sr-only" for="customer-address">Morada de entrega</label>
+        <input
+          id="customer-address"
+          class="cart-input"
+          type="text"
+          placeholder="Morada completa para entrega *"
+          autocomplete="street-address"
+        />
+
+        <label class="sr-only" for="customer-notes">Observações</label>
+        <input
+          id="customer-notes"
+          class="cart-input"
+          type="text"
+          placeholder="Observações (ex: sem cebola, troco)"
+        />
+      </div>
+
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal" class="cart-subtotal-value">0,00€</span>
+      </div>
+
+      <p id="cart-feedback" class="cart-feedback" role="status" aria-live="polite"></p>
+
+      <button id="cart-whatsapp-submit" type="button" class="btn btn-whatsapp btn-full">
+        Enviar pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Notificação rápida ao adicionar item -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts do site (carregados na ordem certa) -->
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
